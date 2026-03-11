@@ -31,7 +31,8 @@ A comprehensive console-based application for managing vehicle rentals including
 ### 1. Clone the Repository
 
 ```bash
-cd vehicle-rental-system
+git clone https://github.com/EmmanuelSHYIRAMBERE/Lab-4-Vehicle-Rental-System.git
+cd Lab-4-Vehicle-Rental-System
 ```
 
 ### 2. Install Dependencies with Poetry
@@ -46,6 +47,18 @@ poetry install
 
 ```bash
 poetry run python main.py
+```
+
+## 🧪 Run Tests
+
+```bash
+poetry run pytest tests/ -v
+```
+
+## 🎨 Run Feature Demo
+
+```bash
+poetry run python demo_features.py
 ```
 
 ### Main Menu Options
